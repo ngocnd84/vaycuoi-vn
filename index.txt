@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VAYCUOI.VN — Haute Couture Bridal Maison | Váy Cưới Thiết Kế & May Đo Cao Cấp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF7F2',
+            ivory: '#F2ECE1',
+            champagne: '#C5A46D',
+            champagneDark: '#A8864D',
+            espresso: '#1F1B18',
+            taupe: '#7A6F66',
+            sand: '#E6DDD0'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #1F1B18;
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .gold-line {
+      background: linear-gradient(90deg, transparent, #C5A46D, transparent);
+    }
+    .glass-nav {
+      background: rgba(250, 247, 242, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .gown-card img {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gown-card:hover img {
+      transform: scale(1.04);
+    }
+    .fade-in {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-champagne/20 selection:text-espresso">
+
+  <!-- Sticky Navigation -->
+  <header id="mainHeader" class="fixed top-0 inset-x-0 z-40 glass-nav border-b border-sand/70 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#hero" class="flex items-center gap-3 shrink-0 group">
+        <img src="./logo.jpg" alt="VAYCUOI.VN Monogram" class="h-12 w-12 rounded-full object-cover border border-champagne/40 shadow-sm" />
+        <div class="flex flex-col">
+          <span class="font-editorial text-xl sm:text-2xl tracking-[0.22em] font-semibold text-espresso leading-none">VAYCUOI.VN</span>
+          <span class="text-[10px] tracking-[0.28em] uppercase text-champagneDark mt-1">Bridal Maison</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-[11px] tracking-[0.12em] uppercase text-espresso/80 font-medium whitespace-nowrap">
+        <a href="#collections" class="hover:text-champagneDark transition-colors">Bộ Sưu Tập</a>
+        <a href="#style-finder" class="hover:text-champagneDark transition-colors">Tư Vấn Dáng Váy</a>
+        <a href="#atelier" class="hover:text-champagneDark transition-colors">Private Atelier</a>
+        <a href="#pricing" class="hover:text-champagneDark transition-colors">Bảng Giá</a>
+        <a href="#brand-dna" class="hover:text-champagneDark transition-colors">Thương Hiệu</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="openWishlistBtn" type="button" aria-label="Danh sách yêu thích" class="relative p-2.5 rounded-full border border-sand hover:border-champagne transition-colors text-espresso">
+          <i data-lucide="heart" class="w-4 h-4"></i>
+          <span id="wishlistBadge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-champagne text-white text-[10px] font-semibold flex items-center justify-center">0</span>
+        </button>
+        <button id="openBookingNavBtn" type="button" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 bg-espresso text-alabaster text-[11px] tracking-[0.12em] uppercase rounded-full hover:bg-champagneDark transition-colors whitespace-nowrap shrink-0">
+          <span>Đặt Lịch Thử Váy</span>
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="Mở menu" class="lg:hidden p-2.5 rounded-full border border-sand text-espresso">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-alabaster border-t border-sand px-6 py-5 space-y-4">
+      <div class="flex flex-col space-y-3 text-xs tracking-[0.18em] uppercase font-medium text-espresso">
+        <a href="#collections" class="mobile-nav-link py-1.5 border-b border-sand/60">Bộ Sưu Tập 2027</a>
+        <a href="#style-finder" class="mobile-nav-link py-1.5 border-b border-sand/60">Tư Vấn Dáng Váy</a>
+        <a href="#atelier" class="mobile-nav-link py-1.5 border-b border-sand/60">Private Atelier</a>
+        <a href="#pricing" class="mobile-nav-link py-1.5 border-b border-sand/60">Bảng Giá Tham Khảo</a>
+        <a href="#brand-dna" class="mobile-nav-link py-1.5 border-b border-sand/60">Nhận Diện Thương Hiệu</a>
+      </div>
+      <button id="openBookingMobileBtn" type="button" class="w-full py-3 bg-espresso text-alabaster text-xs tracking-[0.16em] uppercase rounded-full">
+        Đặt Lịch Private Fitting
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative pt-20 min-h-[88vh] flex items-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="./hero.jpg" alt="VAYCUOI.VN Haute Couture Bridal Collection" class="w-full h-full object-cover object-center" />
+      <div class="absolute inset-0 bg-gradient-to-r from-espresso/80 via-espresso/45 to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-espresso/60 via-transparent to-transparent"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 w-full">
+      <div class="max-w-2xl text-alabaster">
+        <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-alabaster/15 backdrop-blur-md border border-alabaster/25 mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>
+          <span class="text-[11px] tracking-[0.26em] uppercase">La Lumière Collection 2027</span>
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-6xl lg:text-[68px] font-medium leading-[1.06] tracking-tight mb-6">
+          Tuyệt Tác Váy Cưới <br />
+          <span class="italic font-normal text-champagne">Tinh Tế & Độc Bản</span>
+        </h1>
+        <p class="text-sm sm:text-base text-alabaster/90 leading-relaxed max-w-xl mb-10 font-light">
+          Sự giao thoa giữa phom dáng điêu khắc hiện đại, lụa Mikado nguyên bản và kỹ nghệ đính kết ren Chantilly Pháp thủ công — tôn vinh vẻ đẹp thanh lịch vượt thời gian của cô dâu Việt.
+        </p>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#collections" class="px-8 py-4 bg-alabaster text-espresso text-xs tracking-[0.18em] uppercase font-medium rounded-full hover:bg-champagne hover:text-white transition-all shadow-lg">
+            Khám Phá Bộ Sưu Tập
+          </a>
+          <button id="openBookingHeroBtn" type="button" class="px-8 py-4 bg-transparent border border-alabaster/70 text-alabaster text-xs tracking-[0.18em] uppercase font-medium rounded-full hover:bg-alabaster/15 transition-all">
+            Đặt Lịch Thử Váy 1:1
+          </button>
+        </div>
+
+        <!-- Subtle Metrics Strip -->
+        <div class="mt-14 pt-8 border-t border-alabaster/20 grid grid-cols-3 gap-6 max-w-lg">
+          <div>
+            <p class="font-editorial text-2xl sm:text-3xl text-champagne">120+</p>
+            <p class="text-[11px] tracking-wider uppercase text-alabaster/75 mt-1">Thiết kế độc bản</p>
+          </div>
+          <div>
+            <p class="font-editorial text-2xl sm:text-3xl text-champagne">180h</p>
+            <p class="text-[11px] tracking-wider uppercase text-alabaster/75 mt-1">Đính kết thủ công</p>
+          </div>
+          <div>
+            <p class="font-editorial text-2xl sm:text-3xl text-champagne">1 : 1</p>
+            <p class="text-[11px] tracking-wider uppercase text-alabaster/75 mt-1">Phòng thử riêng tư</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Section -->
+  <section id="collections" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+      <div>
+        <p class="text-xs tracking-[0.28em] uppercase text-champagneDark font-medium mb-3">Bộ Sưu Tập Tuyển Chọn</p>
+        <h2 class="font-editorial text-4xl sm:text-5xl text-espresso font-medium">Haute Couture &amp; Minimalist</h2>
+      </div>
+      <p class="text-sm text-taupe max-w-md leading-relaxed">
+        Mỗi thiết kế tại VAYCUOI.VN được dựng phom corset chuẩn xác theo số đo riêng, cho phép lựa chọn linh hoạt giữa thuê cao cấp hoặc may đo sở hữu độc quyền.
+      </p>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 mb-10 border-b border-sand">
+      <div id="categoryFilters" class="flex flex-wrap gap-2">
+        <button data-cat="all" class="cat-btn px-4 py-2 rounded-full text-xs tracking-[0.12em] uppercase bg-espresso text-alabaster transition-all">Tất Cả</button>
+        <button data-cat="minimalist" class="cat-btn px-4 py-2 rounded-full text-xs tracking-[0.12em] uppercase bg-ivory text-espresso hover:bg-sand transition-all">Minimalist Mikado</button>
+        <button data-cat="lace" class="cat-btn px-4 py-2 rounded-full text-xs tracking-[0.12em] uppercase bg-ivory text-espresso hover:bg-sand transition-all">Ren Pháp Thủ Công</button>
+        <button data-cat="couture" class="cat-btn px-4 py-2 rounded-full text-xs tracking-[0.12em] uppercase bg-ivory text-espresso hover:bg-sand transition-all">Haute Couture</button>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <select id="silhouetteFilter" aria-label="Lọc theo phom dáng" class="bg-white border border-sand rounded-full px-4 py-2 text-xs text-espresso focus:outline-none focus:border-champagne">
+          <option value="all">Mọi phom dáng</option>
+          <option value="A-Line">Dáng Chữ A (A-Line)</option>
+          <option value="Mermaid">Dáng Đuôi Cá (Mermaid)</option>
+          <option value="Ballgown">Dáng Bồng Hoàng Gia</option>
+        </select>
+        <select id="sortFilter" aria-label="Sắp xếp theo giá" class="bg-white border border-sand rounded-full px-4 py-2 text-xs text-espresso focus:outline-none focus:border-champagne">
+          <option value="featured">Nổi bật nhất</option>
+          <option value="price-asc">Giá thuê: Thấp đến Cao</option>
+          <option value="price-desc">Giá thuê: Cao đến Thấp</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Gown Grid -->
+    <div id="gownGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+  </section>
+
+  <!-- Interactive Bridal Style Finder -->
+  <section id="style-finder" class="py-20 bg-ivory/80 border-y border-sand">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-xs tracking-[0.28em] uppercase text-champagneDark font-medium mb-3">Tư Vấn Cá Nhân Hóa</p>
+        <h2 class="font-editorial text-4xl sm:text-5xl text-espresso font-medium mb-4">Tìm Chiếc Váy Dành Riêng Cho Bạn</h2>
+        <p class="text-sm text-taupe">Chọn 3 tiêu chí dưới đây để hệ thống stylist gợi ý thiết kế tôn dáng và phù hợp không gian lễ cưới nhất.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Controls -->
+        <div class="lg:col-span-7 bg-alabaster border border-sand rounded-2xl p-6 sm:p-8 space-y-6 shadow-sm">
+          <div>
+            <label class="block text-xs tracking-[0.16em] uppercase text-taupe font-medium mb-3">1. Không gian tiệc cưới</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="quizVenue">
+              <button type="button" data-val="ballroom" class="quiz-opt active px-4 py-3 rounded-xl border border-espresso bg-espresso text-alabaster text-xs font-medium text-left transition-all">Khách sạn 5 sao / Ballroom</button>
+              <button type="button" data-val="garden" class="quiz-opt px-4 py-3 rounded-xl border border-sand bg-white text-espresso text-xs font-medium text-left hover:border-champagne transition-all">Sân vườn / Resort biển</button>
+              <button type="button" data-val="intimate" class="quiz-opt px-4 py-3 rounded-xl border border-sand bg-white text-espresso text-xs font-medium text-left hover:border-champagne transition-all">Tiệc thân mật / Gallery</button>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs tracking-[0.16em] uppercase text-taupe font-medium mb-3">2. Ưu tiên tôn dáng</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="quizBody">
+              <button type="button" data-val="waist" class="quiz-opt active px-4 py-3 rounded-xl border border-espresso bg-espresso text-alabaster text-xs font-medium text-left transition-all">Siết eo &amp; vai trần thanh mảnh</button>
+              <button type="button" data-val="curves" class="quiz-opt px-4 py-3 rounded-xl border border-sand bg-white text-espresso text-xs font-medium text-left hover:border-champagne transition-all">Tôn đường cong đồng hồ cát</button>
+              <button type="button" data-val="regal" class="quiz-opt px-4 py-3 rounded-xl border border-sand bg-white text-espresso text-xs font-medium text-left hover:border-champagne transition-all">Lộng lẫy &amp; nổi bật trên lễ đường</button>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs tracking-[0.16em] uppercase text-taupe font-medium mb-3">3. Ngân sách dự kiến</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="quizBudget">
+              <button type="button" data-val="mid" class="quiz-opt active px-4 py-3 rounded-xl border border-espresso bg-espresso text-alabaster text-xs font-medium text-left transition-all">12 – 20 triệu (Thuê Cao Cấp)</button>
+              <button type="button" data-val="high" class="quiz-opt px-4 py-3 rounded-xl border border-sand bg-white text-espresso text-xs font-medium text-left hover:border-champagne transition-all">22 – 40 triệu (Thuê Luxury)</button>
+              <button type="button" data-val="bespoke" class="quiz-opt px-4 py-3 rounded-xl border border-sand bg-white text-espresso text-xs font-medium text-left hover:border-champagne transition-all">45+ triệu (May Đo Độc Bản)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recommendation Card -->
+        <div id="quizResult" class="lg:col-span-5 bg-white border border-champagne/40 rounded-2xl p-6 shadow-sm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Private Atelier Section -->
+  <section id="atelier" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 relative">
+        <div class="rounded-2xl overflow-hidden shadow-xl border border-sand">
+          <img src="./atelier.jpg" alt="Không gian phòng thử váy Private Atelier VAYCUOI.VN" class="w-full h-auto object-cover" />
+        </div>
+        <div class="hidden sm:block absolute -bottom-6 -right-6 bg-alabaster border border-champagne/40 rounded-xl p-5 shadow-lg max-w-xs">
+          <p class="font-editorial text-xl text-espresso italic">"Mỗi buổi thử váy là một nghi thức riêng tư, nơi ánh sáng và phom dáng hòa quyện."</p>
+          <p class="text-[11px] uppercase tracking-[0.2em] text-champagneDark mt-2">— VAYCUOI.VN Atelier</p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-6">
+        <p class="text-xs tracking-[0.28em] uppercase text-champagneDark font-medium">Trải Nghiệm Private Atelier</p>
+        <h2 class="font-editorial text-4xl sm:text-5xl text-espresso font-medium leading-tight">
+          Nghệ Thuật May Đo <br />Chuẩn Couture Châu Âu
+        </h2>
+        <p class="text-sm text-taupe leading-relaxed">
+          Không gian thử váy riêng biệt theo lịch hẹn giúp cô dâu và gia đình tận hưởng trọn vẹn 90 phút tư vấn 1:1 cùng giám đốc sáng tạo và nghệ nhân rập phom.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+          <div class="p-4 rounded-xl bg-ivory/60 border border-sand">
+            <span class="font-editorial text-2xl text-champagneDark">01</span>
+            <h3 class="text-sm font-semibold text-espresso mt-1">Tư Vấn &amp; Phác Thảo</h3>
+            <p class="text-xs text-taupe mt-1 leading-relaxed">Phân tích tỷ lệ cơ thể, ánh sáng sảnh tiệc và chất liệu phù hợp sắc da.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-ivory/60 border border-sand">
+            <span class="font-editorial text-2xl text-champagneDark">02</span>
+            <h3 class="text-sm font-semibold text-espresso mt-1">Lấy 24 Thông Số Vàng</h3>
+            <p class="text-xs text-taupe mt-1 leading-relaxed">Dựng khung corset định hình nhẹ nhàng, nâng đỡ vòng eo nhưng vẫn êm ái suốt tiệc.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-ivory/60 border border-sand">
+            <span class="font-editorial text-2xl text-champagneDark">03</span>
+            <h3 class="text-sm font-semibold text-espresso mt-1">Đính Kết Thủ Công</h3>
+            <p class="text-xs text-taupe mt-1 leading-relaxed">Sử dụng ren Chantilly, lụa Mikado và ngọc trai nước ngọt khâu tay tỉ mỉ.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-ivory/60 border border-sand">
+            <span class="font-editorial text-2xl text-champagneDark">04</span>
+            <h3 class="text-sm font-semibold text-espresso mt-1">Chỉnh Sửa Hoàn Hảo</h3>
+            <p class="text-xs text-taupe mt-1 leading-relaxed">Fitting cuối trước ngày cưới 7 ngày và bàn giao kèm dịch vụ là hơi chuyên dụng.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-20 bg-espresso text-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="text-xs tracking-[0.28em] uppercase text-champagne font-medium mb-3">Bảng Giá Minh Bạch</p>
+          <h2 class="font-editorial text-4xl sm:text-5xl font-medium">Lựa Chọn Gói Dịch Vụ</h2>
+        </div>
+
+        <!-- Pricing Mode Toggle -->
+        <div class="inline-flex bg-alabaster/10 p-1 rounded-full border border-alabaster/15 self-start">
+          <button id="modeRentBtn" type="button" class="px-5 py-2 rounded-full text-xs tracking-[0.14em] uppercase bg-champagne text-espresso font-semibold transition-all">Thuê Cao Cấp</button>
+          <button id="modeBuyBtn" type="button" class="px-5 py-2 rounded-full text-xs tracking-[0.14em] uppercase text-alabaster/80 hover:text-alabaster transition-all">May Đo Sở Hữu</button>
+        </div>
+      </div>
+
+      <div id="pricingCards" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Brand Identity Showcase (Perfect for pitching vaycuoi.vn package) -->
+  <section id="brand-dna" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white border border-sand rounded-3xl p-8 sm:p-12 shadow-sm">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-4 flex flex-col items-center text-center">
+          <img src="./logo.jpg" alt="Logo chính thức VAYCUOI.VN" class="w-56 h-56 rounded-2xl border border-sand shadow-sm object-cover" />
+          <p class="text-[11px] tracking-[0.22em] uppercase text-taupe mt-4">Monogram VC &amp; Wordmark</p>
+        </div>
+        <div class="lg:col-span-8 space-y-6">
+          <div>
+            <p class="text-xs tracking-[0.28em] uppercase text-champagneDark font-medium mb-2">Hệ Thống Nhận Diện Thương Hiệu</p>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-espresso font-medium">Tinh Thần "Quiet Luxury" Của VAYCUOI.VN</h2>
+          </div>
+          <p class="text-sm text-taupe leading-relaxed">
+            Thiết kế xoay quanh biểu tượng monogram <strong>VC</strong> đan lụa mảnh tinh tế kết hợp font chữ serif tương phản cao, bảng màu đá Travertine – Vàng Champagne – Nâu Espresso giúp thương hiệu dễ dàng ứng dụng trên mác vải dệt, hộp váy cưới cứng, túi giấy ép kim và không gian số.
+          </p>
+
+          <!-- Color Swatches -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div class="p-3 rounded-xl border border-sand bg-alabaster">
+              <div class="h-10 rounded-lg bg-[#FAF7F2] border border-sand mb-2"></div>
+              <p class="text-xs font-semibold text-espresso">Warm Alabaster</p>
+              <p class="text-[11px] text-taupe font-mono">#FAF7F2</p>
+            </div>
+            <div class="p-3 rounded-xl border border-sand bg-alabaster">
+              <div class="h-10 rounded-lg bg-[#C5A46D] mb-2"></div>
+              <p class="text-xs font-semibold text-espresso">Champagne Gold</p>
+              <p class="text-[11px] text-taupe font-mono">#C5A46D</p>
+            </div>
+            <div class="p-3 rounded-xl border border-sand bg-alabaster">
+              <div class="h-10 rounded-lg bg-[#1F1B18] mb-2"></div>
+              <p class="text-xs font-semibold text-espresso">Deep Espresso</p>
+              <p class="text-[11px] text-taupe font-mono">#1F1B18</p>
+            </div>
+            <div class="p-3 rounded-xl border border-sand bg-alabaster">
+              <div class="h-10 rounded-lg bg-[#F2ECE1] border border-sand mb-2"></div>
+              <p class="text-xs font-semibold text-espresso">Soft Ivory</p>
+              <p class="text-[11px] text-taupe font-mono">#F2ECE1</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-ivory border-t border-sand pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-sand">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="./logo.jpg" alt="VAYCUOI.VN" class="h-11 w-11 rounded-full border border-champagne/40" />
+            <span class="font-editorial text-2xl tracking-[0.22em] font-semibold text-espresso">VAYCUOI.VN</span>
+          </div>
+          <p class="text-xs text-taupe max-w-md leading-relaxed">
+            Thương hiệu váy cưới thiết kế và may đo cao cấp mang phong cách tối giản sang trọng. Tiếp đón cô dâu theo lịch hẹn riêng tư mỗi ngày từ 09:00 – 20:30.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xs tracking-[0.2em] uppercase font-semibold text-espresso mb-4">Điều Hướng</h4>
+          <ul class="space-y-2.5 text-xs text-taupe">
+            <li><a href="#collections" class="hover:text-champagneDark transition-colors">Bộ Sưu Tập 2027</a></li>
+            <li><a href="#style-finder" class="hover:text-champagneDark transition-colors">Tư Vấn Dáng Váy</a></li>
+            <li><a href="#atelier" class="hover:text-champagneDark transition-colors">Private Atelier</a></li>
+            <li><a href="#pricing" class="hover:text-champagneDark transition-colors">Bảng Giá Dịch Vụ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs tracking-[0.2em] uppercase font-semibold text-espresso mb-4">Hệ Thống Atelier</h4>
+          <ul class="space-y-2.5 text-xs text-taupe">
+            <li>Hà Nội: Quận Hai Bà Trưng</li>
+            <li>TP. Hồ Chí Minh: Quận 1 &amp; Phú Nhuận</li>
+            <li>Đà Nẵng: Quận Hải Châu</li>
+            <li class="pt-1 font-medium text-espresso">Email: concierge@vaycuoi.vn</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-taupe">
+        <p>© 2027 VAYCUOI.VN — Haute Couture Bridal Maison. All rights reserved.</p>
+        <p>Thiết kế bởi đội ngũ sáng tạo VAYCUOI.VN</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gown Quick-View Modal -->
+  <div id="gownModal" class="hidden fixed inset-0 z-50 bg-espresso/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-alabaster border border-sand rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl fade-in relative">
+      <button id="closeGownModalBtn" type="button" aria-label="Đóng" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 border border-sand flex items-center justify-center text-espresso hover:bg-espresso hover:text-white transition-colors">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+      <div id="gownModalBody" class="grid grid-cols-1 md:grid-cols-2"></div>
+    </div>
+  </div>
+
+  <!-- Wishlist Slide-Over Drawer -->
+  <div id="wishlistDrawer" class="hidden fixed inset-0 z-50 bg-espresso/50 backdrop-blur-sm flex justify-end">
+    <div class="bg-alabaster w-full max-w-md h-full flex flex-col shadow-2xl border-l border-sand">
+      <div class="p-6 border-b border-sand flex items-center justify-between">
+        <div>
+          <h3 class="font-editorial text-2xl text-espresso">Danh Sách Yêu Thích</h3>
+          <p class="text-xs text-taupe mt-0.5">Chọn tối đa 4 mẫu cho buổi thử váy riêng tư</p>
+        </div>
+        <button id="closeWishlistBtn" type="button" aria-label="Đóng danh sách yêu thích" class="p-2 rounded-full border border-sand hover:bg-ivory">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="wishlistItems" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+      <div class="p-6 border-t border-sand bg-white">
+        <button id="bookFromWishlistBtn" type="button" class="w-full py-3.5 bg-espresso text-alabaster text-xs tracking-[0.18em] uppercase rounded-full hover:bg-champagneDark transition-colors">
+          Đặt Lịch Thử Các Mẫu Đã Chọn
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Private Fitting Booking Modal -->
+  <div id="bookingModal" class="hidden fixed inset-0 z-50 bg-espresso/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-alabaster border border-sand rounded-2xl max-w-xl w-full max-h-[92vh] overflow-y-auto shadow-2xl p-6 sm:p-8 relative fade-in">
+      <button id="closeBookingModalBtn" type="button" aria-label="Đóng biểu mẫu đặt lịch" class="absolute top-5 right-5 w-9 h-9 rounded-full border border-sand flex items-center justify-center text-espresso hover:bg-ivory">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <div id="bookingFormContainer">
+        <p class="text-[11px] tracking-[0.26em] uppercase text-champagneDark font-medium mb-1">Private Fitting 1:1</p>
+        <h3 class="font-editorial text-3xl text-espresso mb-2">Đặt Lịch Thử Váy Riêng Tư</h3>
+        <p class="text-xs text-taupe mb-6">Stylist sẽ xác nhận lịch hẹn và chuẩn bị sẵn các thiết kế bạn yêu thích trong vòng 30 phút.</p>
+
+        <form id="bookingForm" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="brideName" class="block text-[11px] uppercase tracking-wider text-taupe mb-1.5">Họ và tên cô dâu *</label>
+              <input id="brideName" type="text" required placeholder="Nguyễn Minh Anh" class="w-full px-4 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-champagne" />
+            </div>
+            <div>
+              <label for="brideEmail" class="block text-[11px] uppercase tracking-wider text-taupe mb-1.5">Email nhận xác nhận *</label>
+              <input id="brideEmail" type="email" required placeholder="minhanh@email.com" class="w-full px-4 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-champagne" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+            <div class="sm:col-span-7">
+              <label for="bridePhone" class="block text-[11px] uppercase tracking-wider text-taupe mb-1.5">Số điện thoại chính *</label>
+              <input id="bridePhone" type="tel" required placeholder="09xx xxx xxx" class="w-full px-4 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-champagne" />
+            </div>
+            <div class="sm:col-span-5">
+              <label for="brideOtt" class="block text-[11px] uppercase tracking-wider text-taupe mb-1.5">Kênh OTT liên hệ</label>
+              <select id="brideOtt" class="w-full px-3 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-champagne">
+                <option value="Zalo">Zalo</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Viber">Viber</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="brideShowroom" class="block text-[11px] uppercase tracking-wider text-taupe mb-1.5">Chọn Atelier</label>
+              <select id="brideShowroom" class="w-full px-4 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-champagne">
+                <option value="Hà Nội — Hai Bà Trưng">Hà Nội — Hai Bà Trưng</option>
+                <option value="TP.HCM — Quận 1">TP.HCM — Quận 1</option>
+                <option value="Đà Nẵng — Hải Châu">Đà Nẵng — Hải Châu</option>
+              </select>
+            </div>
+            <div>
+              <label for="brideDate" class="block text-[11px] uppercase tracking-wider text-taupe mb-1.5">Ngày dự kiến thử váy *</label>
+              <input id="brideDate" type="date" required class="w-full px-4 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-champagne" />
+            </div>
+          </div>
+
+          <div>
+            <label for="brideNote" class="block text-[11px] uppercase tracking-wider text-taupe mb-1.5">Mẫu váy quan tâm / Ghi chú</label>
+            <textarea id="brideNote" rows="2" placeholder="Ví dụ: Quan tâm dòng Minimalist Mikado, tiệc cưới tháng 10/2027..." class="w-full px-4 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-champagne"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 bg-espresso text-alabaster text-xs tracking-[0.18em] uppercase font-medium rounded-full hover:bg-champagneDark transition-colors">
+            Xác Nhận Lịch Hẹn Riêng Tư
+          </button>
+        </form>
+      </div>
+
+      <div id="bookingSuccessContainer" class="hidden text-center py-6 space-y-4">
+        <div class="w-14 h-14 mx-auto rounded-full bg-champagne/15 text-champagneDark flex items-center justify-center">
+          <i data-lucide="check" class="w-7 h-7"></i>
+        </div>
+        <h3 class="font-editorial text-3xl text-espresso">Lịch Hẹn Đã Được Ghi Nhận</h3>
+        <p id="bookingSummaryText" class="text-sm text-taupe leading-relaxed"></p>
+        <div class="inline-block px-5 py-2 rounded-full bg-ivory border border-sand text-xs font-mono text-espresso" id="bookingCode"></div>
+        <div class="pt-2">
+          <button id="resetBookingBtn" type="button" class="px-6 py-2.5 rounded-full border border-espresso text-xs uppercase tracking-[0.15em] hover:bg-espresso hover:text-alabaster transition-colors">
+            Quay Lại Trang Chủ
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-6 right-6 z-50 bg-espresso text-alabaster px-5 py-3 rounded-full shadow-xl text-xs tracking-wide flex items-center gap-2.5 border border-champagne/40">
+    <span class="w-2 h-2 rounded-full bg-champagne"></span>
+    <span id="toastText"></span>
+  </div>
+
+  <script>
+    const IMG_HERO = "./hero.jpg";
+    const IMG_MIKADO = "./mikado.jpg";
+    const IMG_LACE = "./lace.jpg";
+    const IMG_ATELIER = "./atelier.jpg";
+
+    const GOWNS = [
+      {
+        id: 'vc-01',
+        name: 'Celeste Mikado',
+        subtitle: 'Lụa Mikado Nhật Bản & Cổ Trễ Điêu Khắc',
+        category: 'minimalist',
+        categoryLabel: 'Minimalist Mikado',
+        silhouette: 'A-Line',
+        rentPrice: 16000000,
+        buyPrice: 38000000,
+        image: IMG_MIKADO,
+        craftHours: '75 giờ thủ công',
+        fabric: '100% Lụa Mikado Nhật, khung corset 16 xương mềm',
+        venue: ['intimate', 'garden', 'ballroom'],
+        body: ['waist'],
+        budget: 'mid',
+        desc: 'Thiết kế tối giản vượt thời gian với nếp gấp vai trần mềm mại giúp tôn xương quai xanh và vòng eo thon gọn. Phù hợp cả lễ gia tiên hiện đại lẫn tiệc cưới khách sạn.'
+      },
+      {
+        id: 'vc-02',
+        name: 'Aurelia Chantilly',
+        subtitle: 'Ren Pháp Đính Kết Ngọc Trai & Đuôi Cá',
+        category: 'lace',
+        categoryLabel: 'Ren Pháp Thủ Công',
+        silhouette: 'Mermaid',
+        rentPrice: 24000000,
+        buyPrice: 54000000,
+        image: IMG_LACE,
+        craftHours: '140 giờ thủ công',
+        fabric: 'Ren Chantilly Pháp, cườm Nhật & ngọc trai nước ngọt',
+        venue: ['ballroom', 'intimate'],
+        body: ['curves'],
+        budget: 'high',
+        desc: 'Phom đuôi cá ôm trọn đường cong tự nhiên với phần tay ren xuyên thấu tinh xảo. Ánh bắt sáng dịu nhẹ giúp cô dâu tỏa sáng dưới ánh đèn tiệc tối.'
+      },
+      {
+        id: 'vc-03',
+        name: 'Lumière Royale',
+        subtitle: 'Haute Couture Lụa Satin & Khăn Voan Nhà Thờ',
+        category: 'couture',
+        categoryLabel: 'Haute Couture',
+        silhouette: 'Ballgown',
+        rentPrice: 36000000,
+        buyPrice: 78000000,
+        image: IMG_HERO,
+        craftHours: '185 giờ thủ công',
+        fabric: 'Duchess Satin Ý phối cổ ren cao Chantilly & Voan dài 3m',
+        venue: ['ballroom'],
+        body: ['regal', 'waist'],
+        budget: 'bespoke',
+        desc: 'Kiệt tác chủ đạo của BST 2027 kết hợp kỹ thuật xếp ly bất đối xứng trên thân áo cùng cổ ren cao thanh lịch kiểu quý tộc châu Âu.'
+      },
+      {
+        id: 'vc-04',
+        name: 'Élodie Drapé',
+        subtitle: 'Lụa Organza Xếp Ly Cổ Điển',
+        category: 'minimalist',
+        categoryLabel: 'Minimalist Mikado',
+        silhouette: 'A-Line',
+        rentPrice: 14000000,
+        buyPrice: 32000000,
+        image: IMG_MIKADO,
+        craftHours: '60 giờ thủ công',
+        fabric: 'Lụa Organza phối Satin mờ cao cấp',
+        venue: ['garden', 'intimate'],
+        body: ['waist'],
+        budget: 'mid',
+        desc: 'Trọng lượng siêu nhẹ cho tiệc cưới sân vườn và resort biển, dễ dàng di chuyển suốt buổi tiệc mà vẫn giữ phom dáng đứng sang trọng.'
+      },
+      {
+        id: 'vc-05',
+        name: 'Séraphine Pearl',
+        subtitle: 'Đuôi Cá Corset Ren 3D Thủ Công',
+        category: 'lace',
+        categoryLabel: 'Ren Pháp Thủ Công',
+        silhouette: 'Mermaid',
+        rentPrice: 28000000,
+        buyPrice: 62000000,
+        image: IMG_LACE,
+        craftHours: '160 giờ thủ công',
+        fabric: 'Ren Guipure nhập khẩu, pha lê cắt giác & ngọc trai',
+        venue: ['ballroom', 'garden'],
+        body: ['curves'],
+        budget: 'high',
+        desc: 'Điểm nhấn thân corset xuyên thấu tinh tế, cân bằng hoàn hảo giữa sự gợi cảm hiện đại và nét đoan trang cổ điển.'
+      },
+      {
+        id: 'vc-06',
+        name: 'Impératrice Ivory',
+        subtitle: 'Váy Bồng Công Chúa May Đo Độc Bản',
+        category: 'couture',
+        categoryLabel: 'Haute Couture',
+        silhouette: 'Ballgown',
+        rentPrice: 40000000,
+        buyPrice: 85000000,
+        image: IMG_HERO,
+        craftHours: '210 giờ thủ công',
+        fabric: 'Tơ sống Mikado & Tulle lụa 8 lớp nhập Ý',
+        venue: ['ballroom'],
+        body: ['regal'],
+        budget: 'bespoke',
+        desc: 'Thiết kế giới hạn chỉ nhận 5 đơn đặt may mỗi mùa cưới, tặng kèm khăn voan thêu tên viết tắt cô dâu chú rể bằng chỉ vàng champagne.'
+      }
+    ];
+
+    const PRICING_DATA = {
+      rent: [
+        {
+          tier: 'Signature Rental',
+          price: '12 – 18 triệu',
+          unit: '/ lượt thuê 3 ngày',
+          desc: 'Dành cho cô dâu yêu thích dòng Minimalist Mikado thanh lịch, nhẹ nhàng.',
+          features: ['Chọn từ 40+ mẫu BST mới nhất', 'Chỉnh sửa phom chuẩn số đo riêng', 'Tặng kèm voan trơn & phụ kiện cài tóc', 'Miễn phí giặt hấp tiêu chuẩn Couture'],
+          highlight: false
+        },
+        {
+          tier: 'Luxury Couture',
+          price: '20 – 32 triệu',
+          unit: '/ lượt thuê 3 ngày',
+          desc: 'Lựa chọn phổ biến nhất với các thiết kế ren Pháp đính kết thủ công cao cấp.',
+          features: ['Toàn bộ dòng Ren Pháp & Đuôi Cá cao cấp', '2 buổi Private Fitting 1:1 cùng Stylist', 'Tặng voan dài viền ren đồng bộ', 'Hỗ trợ là hơi & đóng hộp vận chuyển tận nơi'],
+          highlight: true
+        },
+        {
+          tier: 'Private Haute Couture',
+          price: '35 – 40 triệu',
+          unit: '/ lượt thuê độc quyền',
+          desc: 'Các thiết kế biểu tượng phiên bản giới hạn cho lễ đường khách sạn 5 sao.',
+          features: ['Cam kết váy mới 100% hoặc nước đầu tiên', 'Thiết kế khăn voan dài 3m riêng biệt', 'Stylist hỗ trợ mặc váy tại khách sạn', 'Ưu đãi 20% khi thuê thêm váy đi bàn'],
+          highlight: false
+        }
+      ],
+      buy: [
+        {
+          tier: 'Bespoke Minimalist',
+          price: '30 – 42 triệu',
+          unit: '/ sở hữu trọn đời',
+          desc: 'May đo mới hoàn toàn theo số đo cá nhân bằng lụa Mikado hoặc Satin Ý.',
+          features: ['Thiết kế riêng dựa trên 24 thông số cơ thể', 'Thêu tên & ngày cưới bên trong tùng váy', '3 buổi thử phom trực tiếp tại Atelier', 'Hộp bảo quản lưu niệm chống ẩm cao cấp'],
+          highlight: false
+        },
+        {
+          tier: 'Bespoke Artisan Lace',
+          price: '48 – 65 triệu',
+          unit: '/ sở hữu trọn đời',
+          desc: 'Tuyệt tác ren Chantilly Pháp và đính kết thủ công hơn 140 giờ công.',
+          features: ['Lựa chọn trực tiếp vải ren & ngọc trai nhập khẩu', 'Giám đốc sáng tạo trực tiếp duyệt phom', 'Tặng kèm voan thiết kế đồng bộ', 'Bảo hành chỉnh sửa phom miễn phí 12 tháng'],
+          highlight: true
+        },
+        {
+          tier: 'Haute Couture Độc Bản',
+          price: '75 – 95 triệu',
+          unit: '/ 1 phiên bản duy nhất',
+          desc: 'Thiết kế sáng tạo mới 100% từ bản vẽ tay, cam kết không sản xuất mẫu thứ hai.',
+          features: ['Bản vẽ phác thảo khung kính làm kỷ niệm', 'Trên 200 giờ đính kết bởi nghệ nhân trưởng', 'Trọn bộ phụ kiện voan & găng tay lụa', 'Ekip chăm sóc trang phục riêng trong ngày cưới'],
+          highlight: false
+        }
+      ]
+    };
+
+    const state = {
+      category: 'all',
+      silhouette: 'all',
+      sort: 'featured',
+      pricingMode: 'rent',
+      wishlist: [],
+      quiz: { venue: 'ballroom', body: 'waist', budget: 'mid' }
+    };
+
+    try {
+      const saved = localStorage.getItem('vaycuoi_wishlist');
+      if (saved) state.wishlist = JSON.parse(saved);
+    } catch (e) {}
+
+    function saveWishlist() {
+      try {
+        localStorage.setItem('vaycuoi_wishlist', JSON.stringify(state.wishlist));
+      } catch (e) {}
+    }
+
+    function formatVnd(num) {
+      return new Intl.NumberFormat('vi-VN').format(num) + 'đ';
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 2800);
+    }
+
+    function updateWishlistBadge() {
+      const badge = document.getElementById('wishlistBadge');
+      if (state.wishlist.length > 0) {
+        badge.textContent = String(state.wishlist.length);
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function toggleWishlist(id) {
+      const idx = state.wishlist.indexOf(id);
+      const gown = GOWNS.find(g => g.id === id);
+      if (idx > -1) {
+        state.wishlist.splice(idx, 1);
+        showToast('Đã bỏ ' + (gown ? gown.name : 'mẫu váy') + ' khỏi danh sách yêu thích');
+      } else {
+        if (state.wishlist.length >= 4) {
+          showToast('Bạn đã chọn đủ 4 mẫu cho một buổi thử váy riêng tư');
+          return;
+        }
+        state.wishlist.push(id);
+        showToast('Đã lưu ' + (gown ? gown.name : 'mẫu váy') + ' vào danh sách thử váy');
+      }
+      saveWishlist();
+      updateWishlistBadge();
+      renderGowns();
+      renderWishlistDrawer();
+    }
+
+    function renderGowns() {
+      let list = GOWNS.filter(g => {
+        const matchCat = state.category === 'all' || g.category === state.category;
+        const matchSil = state.silhouette === 'all' || g.silhouette === state.silhouette;
+        return matchCat && matchSil;
+      });
+
+      if (state.sort === 'price-asc') list.sort((a, b) => a.rentPrice - b.rentPrice);
+      if (state.sort === 'price-desc') list.sort((a, b) => b.rentPrice - a.rentPrice);
+
+      const grid = document.getElementById('gownGrid');
+      if (list.length === 0) {
+        grid.innerHTML = '<div class="col-span-full text-center py-14 text-taupe text-sm">Chưa có thiết kế phù hợp bộ lọc này. Hãy thử chọn lại phom dáng khác.</div>';
+        return;
+      }
+
+      grid.innerHTML = list.map(g => {
+        const isFav = state.wishlist.includes(g.id);
+        return `
+          <article class="gown-card group bg-white rounded-2xl overflow-hidden border border-sand/80 shadow-sm hover:shadow-md transition-all flex flex-col">
+            <div class="relative aspect-[3/4] overflow-hidden bg-ivory">
+              <img src="${g.image}" alt="${g.name}" class="w-full h-full object-cover object-top" />
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-alabaster/90 backdrop-blur text-[10px] tracking-[0.16em] uppercase text-espresso font-medium">
+                ${g.categoryLabel}
+              </span>
+              <button type="button" data-fav="${g.id}" aria-label="Lưu yêu thích" class="fav-btn absolute top-4 right-4 w-9 h-9 rounded-full ${isFav ? 'bg-champagne text-white' : 'bg-alabaster/90 text-espresso hover:bg-champagne hover:text-white'} flex items-center justify-center transition-colors shadow-sm">
+                <i data-lucide="heart" class="w-4 h-4 ${isFav ? 'fill-current' : ''}"></i>
+              </button>
+              <div class="absolute inset-x-4 bottom-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <button type="button" data-view="${g.id}" class="view-btn w-full py-2.5 rounded-full bg-espresso/90 backdrop-blur text-alabaster text-[11px] tracking-[0.16em] uppercase hover:bg-champagneDark transition-colors">
+                  Xem Chi Tiết Thiết Kế
+                </button>
+              </div>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-baseline justify-between gap-2">
+                  <h3 class="font-editorial text-2xl text-espresso font-medium">${g.name}</h3>
+                  <span class="text-[11px] uppercase tracking-wider text-taupe">${g.silhouette}</span>
+                </div>
+                <p class="text-xs text-taupe mt-1">${g.subtitle}</p>
+              </div>
+              <div class="mt-4 pt-4 border-t border-sand/60 flex items-center justify-between">
+                <div>
+                  <p class="text-[10px] uppercase tracking-wider text-taupe">Thuê cao cấp</p>
+                  <p class="text-sm font-semibold text-espresso">${formatVnd(g.rentPrice)}</p>
+                </div>
+                <button type="button" data-view="${g.id}" class="view-btn text-xs text-champagneDark font-medium hover:underline">
+                  Chi tiết &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.fav-btn').forEach(btn => {
+        btn.addEventListener('click', () => toggleWishlist(btn.dataset.fav));
+      });
+      grid.querySelectorAll('.view-btn').forEach(btn => {
+        btn.addEventListener('click', () => openGownModal(btn.dataset.view));
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function openGownModal(id) {
+      const g = GOWNS.find(item => item.id === id);
+      if (!g) return;
+      const isFav = state.wishlist.includes(g.id);
+      const body = document.getElementById('gownModalBody');
+      body.innerHTML = `
+        <div class="aspect-[3/4] md:aspect-auto bg-ivory overflow-hidden">
+          <img src="${g.image}" alt="${g.name}" class="w-full h-full object-cover object-top" />
+        </div>
+        <div class="p-6 sm:p-8 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div>
+              <p class="text-[11px] tracking-[0.22em] uppercase text-champagneDark font-medium">${g.categoryLabel} · ${g.silhouette}</p>
+              <h3 class="font-editorial text-3xl text-espresso mt-1">${g.name}</h3>
+              <p class="text-xs text-taupe mt-1">${g.subtitle}</p>
+            </div>
+            <p class="text-sm text-espresso/85 leading-relaxed">${g.desc}</p>
+            <div class="space-y-2 text-xs text-taupe bg-ivory/70 p-4 rounded-xl border border-sand">
+              <p><strong class="text-espresso">Chất liệu:</strong> ${g.fabric}</p>
+              <p><strong class="text-espresso">Thời gian hoàn thiện:</strong> ${g.craftHours}</p>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3 rounded-xl border border-sand bg-white">
+                <p class="text-[10px] uppercase tracking-wider text-taupe">Thuê cao cấp</p>
+                <p class="text-base font-semibold text-espresso mt-0.5">${formatVnd(g.rentPrice)}</p>
+              </div>
+              <div class="p-3 rounded-xl border border-champagne/40 bg-alabaster">
+                <p class="text-[10px] uppercase tracking-wider text-champagneDark">May đo sở hữu</p>
+                <p class="text-base font-semibold text-espresso mt-0.5">${formatVnd(g.buyPrice)}</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3 pt-2">
+            <button type="button" id="modalBookBtn" class="flex-1 py-3.5 bg-espresso text-alabaster text-xs tracking-[0.16em] uppercase rounded-full hover:bg-champagneDark transition-colors">
+              Đặt Lịch Thử Mẫu Này
+            </button>
+            <button type="button" id="modalFavBtn" class="px-4 py-3.5 rounded-full border border-sand hover:border-champagne text-espresso transition-colors" aria-label="Lưu yêu thích">
+              <i data-lucide="heart" class="w-4 h-4 ${isFav ? 'fill-champagne text-champagne' : ''}"></i>
+            </button>
+          </div>
+        </div>
+      `;
+      document.getElementById('modalBookBtn').addEventListener('click', () => {
+        closeGownModal();
+        openBookingModal('Quan tâm thử mẫu: ' + g.name + ' (' + g.categoryLabel + ')');
+      });
+      document.getElementById('modalFavBtn').addEventListener('click', () => {
+        toggleWishlist(g.id);
+        openGownModal(g.id);
+      });
+      document.getElementById('gownModal').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeGownModal() {
+      document.getElementById('gownModal').classList.add('hidden');
+    }
+
+    function renderWishlistDrawer() {
+      const container = document.getElementById('wishlistItems');
+      if (state.wishlist.length === 0) {
+        container.innerHTML = '<div class="text-center py-12 text-taupe text-sm">Bạn chưa lưu thiết kế nào. Hãy nhấn biểu tượng trái tim trên các mẫu váy bạn yêu thích.</div>';
+        return;
+      }
+      container.innerHTML = state.wishlist.map(id => {
+        const g = GOWNS.find(item => item.id === id);
+        if (!g) return '';
+        return `
+          <div class="flex gap-4 items-center bg-white p-3 rounded-xl border border-sand">
+            <img src="${g.image}" alt="${g.name}" class="w-16 h-20 rounded-lg object-cover object-top shrink-0" />
+            <div class="flex-1 min-w-0">
+              <h4 class="font-editorial text-lg text-espresso truncate">${g.name}</h4>
+              <p class="text-[11px] text-taupe">${g.categoryLabel}</p>
+              <p class="text-xs font-semibold text-champagneDark mt-1">Thuê: ${formatVnd(g.rentPrice)}</p>
+            </div>
+            <button type="button" data-remove="${g.id}" class="remove-fav-btn p-2 text-taupe hover:text-espresso" aria-label="Xóa">
+              <i data-lucide="trash-2" class="w-4 h-4"></i>
+            </button>
+          </div>
+        `;
+      }).join('');
+      container.querySelectorAll('.remove-fav-btn').forEach(btn => {
+        btn.addEventListener('click', () => toggleWishlist(btn.dataset.remove));
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderQuizResult() {
+      const { venue, body, budget } = state.quiz;
+      let best = GOWNS[0];
+      let bestScore = -1;
+      GOWNS.forEach(g => {
+        let score = 0;
+        if (g.venue.includes(venue)) score += 2;
+        if (g.body.includes(body)) score += 3;
+        if (g.budget === budget) score += 2;
+        if (score > bestScore) {
+          bestScore = score;
+          best = g;
+        }
+      });
+
+      const el = document.getElementById('quizResult');
+      el.innerHTML = `
+        <div class="flex items-center justify-between mb-4">
+          <span class="text-[11px] tracking-[0.22em] uppercase text-champagneDark font-semibold">Gợi Ý Hoàn Hảo Nhất</span>
+          <span class="px-2.5 py-1 rounded-full bg-ivory text-[11px] text-espresso font-medium">${best.silhouette}</span>
+        </div>
+        <div class="flex gap-4 items-center mb-5">
+          <img src="${best.image}" alt="${best.name}" class="w-24 h-32 rounded-xl object-cover object-top border border-sand shrink-0" />
+          <div>
+            <h3 class="font-editorial text-2xl text-espresso font-medium">${best.name}</h3>
+            <p class="text-xs text-taupe mt-1">${best.subtitle}</p>
+            <p class="text-xs font-semibold text-espresso mt-3">Thuê: ${formatVnd(best.rentPrice)}</p>
+            <p class="text-[11px] text-taupe">May đo: ${formatVnd(best.buyPrice)}</p>
+          </div>
+        </div>
+        <p class="text-xs text-taupe leading-relaxed mb-5">${best.desc}</p>
+        <div class="flex gap-2.5">
+          <button type="button" id="quizViewBtn" class="flex-1 py-2.5 rounded-full border border-espresso text-espresso text-xs uppercase tracking-[0.14em] hover:bg-ivory transition-colors">Xem Chi Tiết</button>
+          <button type="button" id="quizBookBtn" class="flex-1 py-2.5 rounded-full bg-espresso text-alabaster text-xs uppercase tracking-[0.14em] hover:bg-champagneDark transition-colors">Đặt Thử Mẫu Này</button>
+        </div>
+      `;
+      document.getElementById('quizViewBtn').addEventListener('click', () => openGownModal(best.id));
+      document.getElementById('quizBookBtn').addEventListener('click', () => openBookingModal('Gợi ý Stylist: ' + best.name));
+    }
+
+    function renderPricing() {
+      const plans = PRICING_DATA[state.pricingMode];
+      const container = document.getElementById('pricingCards');
+      container.innerHTML = plans.map(p => `
+        <div class="rounded-2xl p-7 flex flex-col justify-between border ${p.highlight ? 'bg-alabaster text-espresso border-champagne shadow-xl' : 'bg-alabaster/5 text-alabaster border-alabaster/15'}">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs tracking-[0.2em] uppercase ${p.highlight ? 'text-champagneDark' : 'text-champagne'} font-semibold">${p.tier}</span>
+              ${p.highlight ? '<span class="px-2.5 py-0.5 rounded-full bg-champagne/20 text-champagneDark text-[10px] uppercase tracking-wider font-semibold">Phổ Biến</span>' : ''}
+            </div>
+            <div class="flex items-baseline gap-1.5 mb-3">
+              <span class="font-editorial text-4xl font-semibold">${p.price}</span>
+              <span class="text-xs ${p.highlight ? 'text-taupe' : 'text-alabaster/70'}">${p.unit}</span>
+            </div>
+            <p class="text-xs ${p.highlight ? 'text-taupe' : 'text-alabaster/75'} leading-relaxed mb-6">${p.desc}</p>
+            <ul class="space-y-3 mb-8">
+              ${p.features.map(f => `
+                <li class="flex items-start gap-2.5 text-xs ${p.highlight ? 'text-espresso/90' : 'text-alabaster/90'}">
+                  <span class="text-champagne mt-0.5">&#10022;</span>
+                  <span>${f}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+          <button type="button" data-tier="${p.tier}" class="pricing-book-btn w-full py-3 rounded-full text-xs tracking-[0.16em] uppercase font-medium transition-colors ${p.highlight ? 'bg-espresso text-alabaster hover:bg-champagneDark' : 'bg-alabaster/15 text-alabaster hover:bg-champagne hover:text-espresso'}">
+            Tư Vấn Gói Này
+          </button>
+        </div>
+      `).join('');
+
+      container.querySelectorAll('.pricing-book-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const modeLabel = state.pricingMode === 'rent' ? 'Thuê cao cấp' : 'May đo sở hữu';
+          openBookingModal('Quan tâm gói ' + btn.dataset.tier + ' (' + modeLabel + ')');
+        });
+      });
+    }
+
+    function openBookingModal(prefillNote = '') {
+      document.getElementById('bookingFormContainer').classList.remove('hidden');
+      document.getElementById('bookingSuccessContainer').classList.add('hidden');
+      const noteEl = document.getElementById('brideNote');
+      if (prefillNote) {
+        noteEl.value = prefillNote;
+      } else if (state.wishlist.length > 0) {
+        const names = state.wishlist.map(id => (GOWNS.find(g => g.id === id) || {}).name).filter(Boolean);
+        noteEl.value = 'Danh sách váy muốn thử: ' + names.join(', ');
+      }
+      document.getElementById('bookingModal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.add('hidden');
+    }
+
+    // Event Bindings
+    document.getElementById('categoryFilters').addEventListener('click', e => {
+      const btn = e.target.closest('.cat-btn');
+      if (!btn) return;
+      state.category = btn.dataset.cat;
+      document.querySelectorAll('.cat-btn').forEach(b => {
+        b.className = 'cat-btn px-4 py-2 rounded-full text-xs tracking-[0.12em] uppercase transition-all ' +
+          (b.dataset.cat === state.category ? 'bg-espresso text-alabaster' : 'bg-ivory text-espresso hover:bg-sand');
+      });
+      renderGowns();
+    });
+
+    document.getElementById('silhouetteFilter').addEventListener('change', e => {
+      state.silhouette = e.target.value;
+      renderGowns();
+    });
+
+    document.getElementById('sortFilter').addEventListener('change', e => {
+      state.sort = e.target.value;
+      renderGowns();
+    });
+
+    function bindQuizGroup(containerId, key) {
+      document.getElementById(containerId).addEventListener('click', e => {
+        const btn = e.target.closest('.quiz-opt');
+        if (!btn) return;
+        state.quiz[key] = btn.dataset.val;
+        document.querySelectorAll('#' + containerId + ' .quiz-opt').forEach(b => {
+          const active = b.dataset.val === state.quiz[key];
+          b.className = 'quiz-opt px-4 py-3 rounded-xl border text-xs font-medium text-left transition-all ' +
+            (active ? 'border-espresso bg-espresso text-alabaster' : 'border-sand bg-white text-espresso hover:border-champagne');
+        });
+        renderQuizResult();
+      });
+    }
+    bindQuizGroup('quizVenue', 'venue');
+    bindQuizGroup('quizBody', 'body');
+    bindQuizGroup('quizBudget', 'budget');
+
+    document.getElementById('modeRentBtn').addEventListener('click', () => {
+      state.pricingMode = 'rent';
+      document.getElementById('modeRentBtn').className = 'px-5 py-2 rounded-full text-xs tracking-[0.14em] uppercase bg-champagne text-espresso font-semibold transition-all';
+      document.getElementById('modeBuyBtn').className = 'px-5 py-2 rounded-full text-xs tracking-[0.14em] uppercase text-alabaster/80 hover:text-alabaster transition-all';
+      renderPricing();
+    });
+    document.getElementById('modeBuyBtn').addEventListener('click', () => {
+      state.pricingMode = 'buy';
+      document.getElementById('modeBuyBtn').className = 'px-5 py-2 rounded-full text-xs tracking-[0.14em] uppercase bg-champagne text-espresso font-semibold transition-all';
+      document.getElementById('modeRentBtn').className = 'px-5 py-2 rounded-full text-xs tracking-[0.14em] uppercase text-alabaster/80 hover:text-alabaster transition-all';
+      renderPricing();
+    });
+
+    // Modals & Drawers
+    document.getElementById('openBookingNavBtn').addEventListener('click', () => openBookingModal());
+    document.getElementById('openBookingHeroBtn').addEventListener('click', () => openBookingModal());
+    document.getElementById('openBookingMobileBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.add('hidden');
+      openBookingModal();
+    });
+    document.getElementById('closeBookingModalBtn').addEventListener('click', closeBookingModal);
+    document.getElementById('resetBookingBtn').addEventListener('click', closeBookingModal);
+    document.getElementById('closeGownModalBtn').addEventListener('click', closeGownModal);
+
+    document.getElementById('openWishlistBtn').addEventListener('click', () => {
+      renderWishlistDrawer();
+      document.getElementById('wishlistDrawer').classList.remove('hidden');
+    });
+    document.getElementById('closeWishlistBtn').addEventListener('click', () => {
+      document.getElementById('wishlistDrawer').classList.add('hidden');
+    });
+    document.getElementById('bookFromWishlistBtn').addEventListener('click', () => {
+      document.getElementById('wishlistDrawer').classList.add('hidden');
+      openBookingModal();
+    });
+
+    document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => document.getElementById('mobileMenu').classList.add('hidden'));
+    });
+
+    document.getElementById('bookingForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('brideName').value.trim();
+      const phone = document.getElementById('bridePhone').value.trim();
+      const ott = document.getElementById('brideOtt').value;
+      const showroom = document.getElementById('brideShowroom').value;
+      const dateVal = document.getElementById('brideDate').value;
+      const code = 'VC-' + Math.floor(100000 + Math.random() * 900000);
+
+      document.getElementById('bookingSummaryText').textContent =
+        'Cảm ơn ' + name + '. Stylist tại ' + showroom + ' sẽ liên hệ qua ' + ott + ' (' + phone + ') để xác nhận lịch thử váy riêng tư ngày ' + dateVal + '.';
+      document.getElementById('bookingCode').textContent = 'Mã đặt lịch: ' + code;
+      document.getElementById('bookingFormContainer').classList.add('hidden');
+      document.getElementById('bookingSuccessContainer').classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
+    });
+
+    // Backdrop click close
+    ['gownModal', 'bookingModal', 'wishlistDrawer'].forEach(id => {
+      document.getElementById(id).addEventListener('click', e => {
+        if (e.target.id === id) document.getElementById(id).classList.add('hidden');
+      });
+    });
+
+    // Init
+    updateWishlistBadge();
+    renderGowns();
+    renderQuizResult();
+    renderPricing();
+    if (window.lucide) lucide.createIcons();
+  </script>
+</body>
+</html>
